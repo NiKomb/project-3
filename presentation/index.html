@@ -7,10 +7,10 @@
     <meta name="description" content="Кейс Альфа-Бизнеса о рабочих делах и знакомстве с банком. Две компоновки главной и план проверки.">
     <link rel="icon" type="image/svg+xml" href="/project-3/favicon.svg">
     <title>Дела и задания · Альфа-Бизнес</title>
-    <script type="module" crossorigin src="/project-3/assets/presentation-D0ajDjN3.js"></script>
-    <link rel="modulepreload" crossorigin href="/project-3/assets/tokens-DAkVvvar.js">
-    <link rel="stylesheet" crossorigin href="/project-3/assets/tokens-lRw8yjt2.css">
-    <link rel="stylesheet" crossorigin href="/project-3/assets/presentation-BSh5NazJ.css">
+    <script type="module" crossorigin src="/project-3/assets/presentation-BfG9ixBO.js"></script>
+    <link rel="modulepreload" crossorigin href="/project-3/assets/tokens-CAcQ2j0Q.js">
+    <link rel="stylesheet" crossorigin href="/project-3/assets/tokens-CiWEdTK6.css">
+    <link rel="stylesheet" crossorigin href="/project-3/assets/presentation-CrLq6y9Z.css">
   </head>
   <body>
     <main class="viewer">
@@ -26,6 +26,28 @@
           </div>
         </section>
 
+        <section class="slide slide--wide slide--task" id="slide-task" aria-labelledby="task-title" hidden>
+          <div class="heading">
+            <p class="eyebrow">Discover</p>
+            <h2 id="task-title">Понимание задачи</h2>
+            <p class="summary">Как помочь предпринимателю сразу понять, за&nbsp;что взяться?</p>
+          </div>
+          <div class="task-grid">
+            <div class="task-card">
+              <h3>Проблема</h3>
+              <p>На&nbsp;главной цветные счётчики показывают количество дел и&nbsp;их приоритет без&nbsp;контекста и&nbsp;названий. Задания по&nbsp;знакомству с&nbsp;банком и&nbsp;прогресс находятся в&nbsp;отдельных блоках</p>
+            </div>
+            <div class="task-card">
+              <h3>Предпринимателю</h3>
+              <p>В&nbsp;одном разделе видно, какое дело требует внимания сейчас. Например, можно сразу открыть платёж, который ждёт подписи. Там&nbsp;же доступны следующее задание и&nbsp;прогресс</p>
+            </div>
+            <div class="task-card">
+              <h3>Бизнесу</h3>
+              <p>Ожидаем, что больше важных дел будет выполнено в&nbsp;срок и&nbsp;больше клиентов завершат задания по&nbsp;знакомству с&nbsp;банком</p>
+            </div>
+          </div>
+        </section>
+
         <section class="slide slide--wide slide--audit" id="slide-2" aria-labelledby="audit-title" hidden>
           <div class="heading">
             <p class="eyebrow">Discover</p>
@@ -33,7 +55,7 @@
           </div>
           <div class="copy">
             <p>Рядом с&nbsp;балансом видно число дел. Задания и&nbsp;прогресс видны во&nbsp;вкладке «Рекомендуем»</p>
-            <p>Я&nbsp;решил собрать всё в&nbsp;одном блоке и&nbsp;показать важные дела первыми</p>
+            <p>Необходимо собрать дела и&nbsp;задания в&nbsp;одном блоке, показать важные дела первыми и&nbsp;предложить ещё один полезный блок для&nbsp;главной</p>
           </div>
           <figure class="visual audit">
             <div class="audit-image">
@@ -255,8 +277,14 @@
 
         <nav class="viewer-controls" aria-label="Навигация по слайдам">
           <button type="button" id="previous" aria-label="Предыдущий слайд" disabled></button>
-          <output id="position" aria-live="polite" aria-label="Номер слайда">01 / 11</output>
+          <output id="position" aria-live="polite" aria-label="Номер слайда">01 / 12</output>
           <button type="button" id="next" aria-label="Следующий слайд"></button>
+          <button type="button" id="fullscreen" aria-label="На весь экран" title="На весь экран" disabled>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path class="fullscreen-enter" d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/>
+              <path class="fullscreen-exit" d="M3 8h5V3m13 5h-5V3M3 16h5v5m13-5h-5v5"/>
+            </svg>
+          </button>
         </nav>
       </div>
     </main>
